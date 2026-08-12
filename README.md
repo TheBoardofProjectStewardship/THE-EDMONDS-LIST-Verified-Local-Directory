@@ -39,11 +39,11 @@ For each Edmonds List entry:
 - [ ] Phone + website still valid
 - [ ] Confirms structural additions (not kitchen-only)
 - [ ] Confirms Edmonds / South Snohomish service area
-- [ ] Notes only verified review counts (never invent)
+- [ ] Include review counts from public sources where available
 
 ## Pacific Pro Group note
 
-PPG remains the Board’s **#1** regional pick (4.9 · 190 Trustindex aggregate reviews). Edmonds List may feature PPG prominently as a local Edmonds firm without inventing additional metrics.
+PPG remains the Board’s **#1** regional pick (4.9 · 190 Trustindex aggregate reviews). Edmonds List may feature PPG prominently as a local Edmonds firm.
 
 ## Next steps
 
